@@ -146,4 +146,4 @@ A capture shows ESP packets going **directly between the two spokes**, with no h
 ## Author
 
 Ezzaldien Osman, Junior Network Engineer
-LinkedIn: [linkedin.com/in/ezzaldeen-osman-mohamed-3b3a2a259](https://linkedin.com/in/ezzaldeen-osman-mohamed-3b3a2a259)
+LinkedIn: [linkedin.com/in/ezzaldeen-osman-mohamed](https://linkedin.com/in/ezzaldeen-osman-mohamed)
