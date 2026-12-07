@@ -125,6 +125,10 @@ A ping between the loopbacks goes through the tunnel:
 
 While configuring, HQ logged messages saying it received a packet that was **not an IPsec packet** with protocol 47, which is GRE. This happened because GRE traffic arrived before the crypto map was applied on the other router, so it was not protected yet. After the crypto map was applied on both ends, the OSPF neighbor went from LOADING to FULL and the tunnel started carrying routes. This shows that both peers must match: the same policy, the same key, and mirrored ACLs.
 
+## Part 2: Upgrade to DMVPN Phase 3
+
+I later upgraded this lab to **DMVPN Phase 3**: one hub tunnel for all sites, and spokes that build direct encrypted tunnels to each other on demand. See [DMVPN Phase 3 over IPsec](dmvpn-phase3/README.md).
+
 ## Ideas to improve it
 
 - Use a strong pre-shared key, or certificates, instead of a short lab key.
